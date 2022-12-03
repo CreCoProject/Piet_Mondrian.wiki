@@ -59,6 +59,11 @@ https://en.wikipedia.org/wiki/Esoteric_programming_language#Piet
 
 https://de.wikipedia.org/wiki/Piet_(Programmiersprache)
 
+https://retas.de/thomas/computer/programs/useless/piet/explain.html
+
+http://www.dangermouse.net/esoteric/piet.html
+
+http://www.dangermouse.net/esoteric/piet/samples.html
 
 Blender
 Blender Python
