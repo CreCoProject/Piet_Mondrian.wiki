@@ -23,28 +23,42 @@ https://www.kunst-zeiten.de/De_Stijl
 
 # Neo Plasticizes
 https://en.wikipedia.org/wiki/Neoplasticism
+
 https://www.tate.org.uk/art/art-terms/n/neo-plasticism
+
 https://www.ideelart.com/magazine/neoplasticism
+
 http://www.visual-arts-cork.com/history-of-art/neo-plasticism.htm
+
 https://www.theartstory.org/movement/neo-plasticism/
 
 # Processing
 https://processing.org/
+
 https://en.wikipedia.org/wiki/Processing
+
 https://www.toptal.com/game/ultimate-guide-to-processing-the-fundamentals
+
 https://happycoding.io/tutorials/processing/
+
 https://www.quora.com/What-can-I-do-with-Processing-Programming-language
 
 # Line Function in Processing
 https://processing.org/reference/line_.html
+
 https://processing.org/reference/strokeWeight_.html
+
 https://processing.org/reference/stroke_.html
+
 https://processing.org/examples/pointslines.html
+
 https://processing.org/examples/continuouslines.html
 
 # Piet Programming Language
 https://en.wikipedia.org/wiki/Esoteric_programming_language#Piet
+
 https://de.wikipedia.org/wiki/Piet_(Programmiersprache)
+
 
 Blender
 Blender Python
