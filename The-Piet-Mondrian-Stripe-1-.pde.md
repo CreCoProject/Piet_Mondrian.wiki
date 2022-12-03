@@ -10,7 +10,7 @@ Some Aspect Sheme on Gimp. To Work with Sounds I would advice
 Supercollider. But at this Point you should try firstly 
 Mondrians Art on Processing
 
-# Piet Mondrian
+## Piet Mondrian
 https://de.wikipedia.org/wiki/Piet_Mondrian
 
 https://www.wikiart.org/de/piet-mondrian
@@ -21,7 +21,7 @@ https://www.holland.com/de/tourist/holland-storys/mondrian-de-stijl.htm
 
 https://www.kunst-zeiten.de/De_Stijl
 
-# Neo Plasticizes
+## Neo Plasticizes
 https://en.wikipedia.org/wiki/Neoplasticism
 
 https://www.tate.org.uk/art/art-terms/n/neo-plasticism
@@ -32,7 +32,7 @@ http://www.visual-arts-cork.com/history-of-art/neo-plasticism.htm
 
 https://www.theartstory.org/movement/neo-plasticism/
 
-# Processing
+## Processing
 https://processing.org/
 
 https://en.wikipedia.org/wiki/Processing
@@ -43,7 +43,7 @@ https://happycoding.io/tutorials/processing/
 
 https://www.quora.com/What-can-I-do-with-Processing-Programming-language
 
-# Line Function in Processing
+## Line Function in Processing
 https://processing.org/reference/line_.html
 
 https://processing.org/reference/strokeWeight_.html
@@ -54,7 +54,7 @@ https://processing.org/examples/pointslines.html
 
 https://processing.org/examples/continuouslines.html
 
-# Piet Programming Language
+## Piet Programming Language
 https://en.wikipedia.org/wiki/Esoteric_programming_language#Piet
 
 https://de.wikipedia.org/wiki/Piet_(Programmiersprache)
@@ -65,8 +65,57 @@ http://www.dangermouse.net/esoteric/piet.html
 
 http://www.dangermouse.net/esoteric/piet/samples.html
 
-Blender
-Blender Python
-GIMP
-GIMP Sheme
-Supercollider 
+## Blender
+https://www.blender.org/
+
+https://www.blender.org/features/
+
+https://en.wikipedia.org/wiki/Blender_(software)
+
+https://github.com/blender/blender
+
+https://blendermarket.com/
+
+## Blender Python
+https://docs.blender.org/api/current/index.html
+
+https://docs.blender.org/api/current/info_quickstart.html
+
+https://docs.blender.org/api/current/info_tips_and_tricks.html
+
+https://k3no.medium.com/the-basics-of-using-python-in-blender-46831fd094e6
+
+https://www.gdquest.com/docs/guidelines/best-practices/blender-python/
+
+## GIMP
+https://www.gimp.org/
+
+https://en.wikipedia.org/wiki/GIMP
+
+https://web.archive.org/web/20140818093636/http://gimpmagazine.org/
+
+https://www.openhub.net/p/gimp
+
+https://omr.com/de/reviews/product/gimp
+
+## GIMP Sheme
+https://www.gimp.org/tutorials/Basic_Scheme/
+
+https://docs.gimp.org/2.10/de/gimp-using-script-fu-tutorial.html
+
+https://www.gimp.org/docs/script-fu-update.html
+
+https://www.gimp-handbuch.de/gimp-script-fu
+
+https://www.gimp-handbuch.de/
+
+## Supercollider 
+https://supercollider.github.io/
+
+https://en.wikipedia.org/wiki/SuperCollider
+
+https://www.audiosynth.com/
+
+https://composerprogrammer.com/teaching/supercollider/sctutorial/tutorial.html
+
+https://doc.sccode.org/
