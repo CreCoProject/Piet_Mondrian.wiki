@@ -12,9 +12,13 @@ Mondrians Art on Processing
 
 # Piet Mondrian
 https://de.wikipedia.org/wiki/Piet_Mondrian
+
 https://www.wikiart.org/de/piet-mondrian
+
 https://www.hausaufderalb.de/piet-mondrian
+
 https://www.holland.com/de/tourist/holland-storys/mondrian-de-stijl.htm
+
 https://www.kunst-zeiten.de/De_Stijl
 
 # Neo Plasticizes
