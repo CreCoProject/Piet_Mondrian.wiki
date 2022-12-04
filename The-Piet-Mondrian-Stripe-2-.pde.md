@@ -10,10 +10,26 @@ we can get very near to the Designing Process of Piet
 Mondrian. And in Because of this I love Piet Mondrians
 Art for Introduction of Recursivity to the Art Coding.
 
-Processing Lines
-Lines in Art
-Spread as Technique in Art
-Horizontal and Vertical
+## Processing Lines
+https://processing.org/examples/pointslines.html
+https://processing.org/examples/continuouslines.html
+https://processing.org/reference/strokeWeight_.html
+https://processing.org/reference/stroke_.html
+
+## Lines in Art
+https://thevirtualinstructor.com/line.html
+https://www.artyfactory.com/art_appreciation/visual-elements/line.html
+https://www.khanacademy.org/humanities/ap-art-history/start-here-apah/elements-of-art-apah/a/line
+https://artfilemagazine.com/line-in-art/
+https://www.pinterest.de/pin/652670170982886847/
+
+## Horizontal and Vertical
+https://en.wikipedia.org/wiki/Vertical_and_horizontal
+https://www.splashlearn.com/math-vocabulary/geometry/horizontal
+https://www.researchgate.net/figure/Three-dimensions-of-movement-Vertical-horizontal-and-depth_fig2_236670421
+https://www.bbc.co.uk/bitesize/topics/zb6tyrd/articles/zxc9ydm
+https://www.crossknowledge.com/blog/horizontal-vertical-development/
+
 Neoplasticism
 Evoution in the Work of Piet Mondrian
 Evolution in Abstract Art
