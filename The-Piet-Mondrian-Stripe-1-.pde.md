@@ -10,6 +10,13 @@ Some Aspect Sheme on Gimp. To Work with Sounds I would advice
 Supercollider. But at this Point you should try firstly 
 Mondrians Art on Processing
 
+ERROR:
+The Original File implies a little Error.
+The Divisions are Mixed up. So the Divisions are
+Overlapping.
+For the Corrected Code see the File:
+MondrianStripe1 Corrected.pde
+
 ## Piet Mondrian
 https://de.wikipedia.org/wiki/Piet_Mondrian
 
