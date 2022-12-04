@@ -30,8 +30,17 @@ http://sdrc.lib.uiowa.edu/dada/De_Stijl/index.htm
 http://www.dofoundation.com/dr001.html
 http://arthistoryproject.com/artists/theo-van-doesburg/de-stijl-manifesto/
 
-Piet Mondrian and Neoplasticism
-The Content of Piet Mondrians Images
+## Piet Mondrian and Neoplasticism
+https://www.tate.org.uk/art/art-terms/n/neo-plasticism
+https://www.moma.org/collection/terms/neo-plasticism
+http://www.pietmondrian.eu/english/mondrians-oeuvre/4-cubism-neoplasticism.html
+https://arthistoryproject.com/artists/piet-mondrian/the-collected-writings-of-piet-mondrian/general-principals-of-neo-plasticism/
+https://www.bauhauskooperation.com/knowledge/publications/publikationen-zum-bauhaus/piet-mondrian-new-design-neoplasticism-nieuwe-beelding/
+
+## The Content of Piet Mondrians Images
+https://www.metmuseum.org/art/collection/search/490012
+
+
 Horizontal and Vertical by Piet Mondrian
 The Divsion of the Surface by Piet Mondrian
 Colored Surfaces by Piet Mondrian
