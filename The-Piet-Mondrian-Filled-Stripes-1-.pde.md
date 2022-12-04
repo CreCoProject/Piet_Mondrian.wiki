@@ -8,9 +8,28 @@ expand his Content with Colored Surfaces but reduced his Lines
 to only black Color. In the Future of this Stage he breaks up
 the Lines and smeared the difference between Lines and Surfaces.
 So I hope you will enjoy my little Program.
-Piet Mondrian
-Piet Mondrian and the Evolution of Abstract Art
-Piet Mondrian and de Stijl
+
+## Piet Mondrian
+https://de.wikipedia.org/wiki/Piet_Mondrian
+https://www.wikiart.org/de/piet-mondrian
+https://www.hausaufderalb.de/piet-mondrian
+https://blog.artsper.com/de/ein-naeherer-einblick-de/10-dinge-piet-mondrian/
+https://www.kunstsammlung.de/de/exhibitions/mondrian-evolution
+
+## Piet Mondrian and the Evolution of Abstract Art
+https://emptyeasel.com/2007/04/17/piet-mondrian-the-evolution-of-pure-abstract-paintings/
+https://www.ideelart.com/magazine/piet-mondrian-artwork
+https://www.artsy.net/article/matthew-how-mondrian-went-abstract
+https://www.hatjecantz.de/mondrian-evolution-8192-1.html
+https://www.youtube.com/watch?v=ZRH4a5vzvEM
+
+## Piet Mondrian and de Stijl
+https://www.holland.com/de/tourist/holland-storys/mondrian-de-stijl.htm
+https://en.wikipedia.org/wiki/De_Stijl
+http://sdrc.lib.uiowa.edu/dada/De_Stijl/index.htm
+http://www.dofoundation.com/dr001.html
+http://arthistoryproject.com/artists/theo-van-doesburg/de-stijl-manifesto/
+
 Piet Mondrian and Neoplasticism
 The Content of Piet Mondrians Images
 Horizontal and Vertical by Piet Mondrian
