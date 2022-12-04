@@ -96,7 +96,52 @@ https://www.geeksforgeeks.org/introduction-to-recursion-data-structure-and-algor
 
 https://developer.ibm.com/articles/l-recurs/
 
-Horizontal and Vertical by Kandinsky
-Piet Mondrian
-Processing
-Processing Recursivity
+## Horizontal and Vertical by Bauhaus
+https://www.wikiart.org/en/johannes-itten/horizontal-vertical-1915
+
+https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
+
+https://www.wassily-kandinsky.org/Points.jsp
+
+https://shop.bauhaus-movement.com/vertical-and-horizontal-composition-rug
+
+https://www.khanacademy.org/humanities/art-1010/german-art-between-the-wars/bauhaus/a/the-bauhaus-marcel-breuer
+
+## Piet Mondrian
+https://de.wikipedia.org/wiki/Piet_Mondrian
+
+https://www.wikiart.org/de/piet-mondrian
+
+https://www.hausaufderalb.de/piet-mondrian
+
+https://www.deutschlandfunk.de/vor-75-jahren-der-tod-des-malers-piet-mondrian-100.html
+
+## Processing
+https://processing.org/
+
+https://de.wikipedia.org/wiki/Processing
+
+https://stackoverflow.com/questions/2918289/what-is-the-processing-programming-language-used-for
+
+https://edutechwiki.unige.ch/en/Processing_(programming_language)
+
+https://visualisingadvocacy.org/node/725.html
+
+## Processing Recursivity
+https://processing.org/examples/recursion.html
+
+https://processing.org/examples/tree.html
+
+http://learningprocessing.com/examples/chp13/example-13-08-recursion
+
+https://runestone.academy/ns/books/published/javajavajava/recursive-array-processing.html
+
+https://makezine.com/article/technology/arduino/codebox-explore-recursion-with-processing/
+
+
+
+
+
+
+
+
