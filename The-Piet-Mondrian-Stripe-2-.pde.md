@@ -9,3 +9,17 @@ in Horizontal or Vertical and so again. With this Method
 we can get very near to the Designing Process of Piet
 Mondrian. And in Because of this I love Piet Mondrians
 Art for Introduction of Recursivity to the Art Coding.
+
+Processing Lines
+Lines in Art
+Spread as Technique in Art
+Horizontal and Vertical
+Neoplasticism
+Evoution in the Work of Piet Mondrian
+Evolution in Abstract Art
+Recursivity in Art
+Recursivity in Programming
+Horizontal and Vertical by Kandinsky
+Piet Mondrian
+Processing
+Processing Recursivity
