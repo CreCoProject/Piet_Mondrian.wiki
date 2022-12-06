@@ -106,4 +106,19 @@ https://www.arthipo.com/composition-in-oval-with-color-surfaces-2-1914-piet-mond
 https://news.harvard.edu/gazette/story/2001/05/experts-say-mondrians-rectangles-not-so-square/
 
 ## Processing
-Deviantart
+https://processing.org/
+
+https://en.wikipedia.org/wiki/Processing
+
+https://www.toptal.com/game/ultimate-guide-to-processing-the-fundamentals
+
+https://happycoding.io/tutorials/processing/
+
+## Deviantart
+https://www.deviantart.com/
+
+https://en.wikipedia.org/wiki/DeviantArt
+
+https://www.facebook.com/deviantart/
+
+https://www.youtube.com/channel/UCtVqj_0wp5G6F2cCfG7mhVQ
