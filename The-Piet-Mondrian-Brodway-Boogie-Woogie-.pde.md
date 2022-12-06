@@ -56,8 +56,26 @@ http://www.see-this-sound.at/werke/46.html
 
 https://www.piet-mondrian.org/broadway-boogie-woogie.jsp
 
-Boogie Woogie
-Paradigms
+## Boogie Woogie
+https://en.wikipedia.org/wiki/Boogie-woogie
+
+https://www.britannica.com/art/boogie-woogie
+
+https://study.com/academy/lesson/boogie-woogie-definition-history-music-songs.html
+
+https://www.jazzinamerica.org/jazzresources/stylesheets/5
+
+https://www.jazzhistorytree.com/boogie-woogie/
+
+## Paradigms
+https://en.wikipedia.org/wiki/Paradigm
+
+https://dictionary.cambridge.org/de/worterbuch/englisch/paradigm
+
+https://www.merriam-webster.com/dictionary/paradigm
+
+
+
 Paradigms in Art
 Lines by Piet Mondrian
 Surfaces by Piet Mondrian
