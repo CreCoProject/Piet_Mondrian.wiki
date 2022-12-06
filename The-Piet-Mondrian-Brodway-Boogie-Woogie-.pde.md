@@ -74,10 +74,36 @@ https://dictionary.cambridge.org/de/worterbuch/englisch/paradigm
 
 https://www.merriam-webster.com/dictionary/paradigm
 
+## Paradigms in Art
+https://www.futurelearn.com/info/courses/taoism-and-western-culture/0/steps/105403
 
+https://www.researchgate.net/publication/331671465_The_Modern_Paradigm_of_Art_and_Its_Frontiers
 
-Paradigms in Art
-Lines by Piet Mondrian
-Surfaces by Piet Mondrian
-Processing
+https://sites.psu.edu/janechungrclblog/2014/10/23/art-paradigm-shift-from-portraits-to-abstract/
+
+https://journal.fi/kultpol/article/view/64192/25493
+
+https://www.igi-global.com/ViewTitle.aspx?TitleId=254836&isxn=9781799838357
+
+## Lines by Piet Mondrian
+https://www.bbc.com/culture/article/20220711-piet-mondrian-and-the-six-lines-that-made-a-masterpiece
+
+https://arthistoryproject.com/artists/piet-mondrian/composition-with-lines-composition-in-black-and-white/
+
+http://dada.compart-bremen.de/item/artwork/634
+
+https://www.pinterest.de/pin/477029785499910934/
+
+https://www.azquotes.com/author/22953-Piet_Mondrian
+
+## Surfaces by Piet Mondrian
+https://incca.org/project-painting-surfaces-mondrian-appel-and-schoonhoven-2021-2023
+
+https://www.pinterest.de/pin/562598178432095226/
+
+https://www.arthipo.com/composition-in-oval-with-color-surfaces-2-1914-piet-mondrian.html
+
+https://news.harvard.edu/gazette/story/2001/05/experts-say-mondrians-rectangles-not-so-square/
+
+## Processing
 Deviantart
