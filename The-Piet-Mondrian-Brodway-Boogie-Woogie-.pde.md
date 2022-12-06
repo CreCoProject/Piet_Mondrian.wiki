@@ -12,10 +12,50 @@ Or you can see my own Versions created with this Program - and
 lots of much Images at:
 https://www.deviantart.com/crecoproject
 
-Piet Mondrian
-De Stijl
-The Evolution of Abstract Art
-Brodway Boogie Woogie
+## Piet Mondrian
+https://de.wikipedia.org/wiki/Piet_Mondrian
+
+https://www.wikiart.org/de/piet-mondrian
+
+https://www.hausaufderalb.de/piet-mondrian
+
+https://blog.artsper.com/de/ein-naeherer-einblick-de/10-dinge-piet-mondrian/
+
+https://www.kunstsammlung.de/de/exhibitions/mondrian-evolution
+
+## De Stijl
+https://en.wikipedia.org/wiki/De_Stijl
+
+https://www.theartstory.org/movement/de-stijl/
+
+https://magazine.artland.com/art-movement-de-stijl/
+
+http://www.designlexikon.net/Fachbegriffe/D/destijl.html
+
+https://architekten-scout.com/allgemein/de-stijl
+
+## The Evolution of Abstract Art
+https://blog.artsper.com/en/a-closer-look/a-short-history-of-abstract-art/
+
+https://useum.org/abstract-art/history-of-abstract-art
+
+https://www.tate.org.uk/art/brief-history-abstract-art-turner-mondrian-and-more
+
+https://www.ideelart.com/magazine/defining-moments-in-the-history-of-abstract-art-by-phillip-barcio
+
+https://en.wikipedia.org/wiki/Abstract_art
+
+## Brodway Boogie Woogie
+https://www.moma.org/collection/works/78682
+
+https://de.wikipedia.org/wiki/Victory_Boogie_Woogie
+
+https://newyorkaktuell.nyc/abroadway-boogie-woogie-von-piet-mondrian-eines-der-wichtigsten-und-sicher-auch-teuersten-gemalde-mit-new-york-motiv/
+
+http://www.see-this-sound.at/werke/46.html
+
+https://www.piet-mondrian.org/broadway-boogie-woogie.jsp
+
 Boogie Woogie
 Paradigms
 Paradigms in Art
