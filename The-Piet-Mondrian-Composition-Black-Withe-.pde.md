@@ -92,7 +92,39 @@ https://www.widewalls.ch/magazine/analytic-cubism
 ## Piet Mondrians synthetically Cubism Paintings
 https://www.piet-mondrian.org/composition.jsp
 
+http://www.pietmondrian.eu/english/mondrians-oeuvre/4-cubism-neoplasticism.html
+
+https://smarthistory.org/mondrian-composition-ii-in-red-blue-and-yellow/
+
+https://artsandculture.google.com/story/6-artists-who-made-cubism-popular/nQJi5Lg9G1yrJg
+
+https://www.theguardian.com/artanddesign/2014/feb/25/picasso-mondrian-genius-at-work
+
+## Heinz Mack
+https://www.mack-kunst.com/
+
+https://en.wikipedia.org/wiki/Heinz_Mack
+
+https://www.kunstpalast.de/mack
+
+http://www.artnet.de/k%C3%BCnstler/Heinz-Mack/
+
+https://www.gallery-neher.com/kuenstler/heinz-mack/
+
+## The Artists Group Zero 
+https://en.wikipedia.org/wiki/Zero_(art)
+
+http://zerofoundation.de/
+
+https://magazine.artland.com/art-movement-zero-group/
+
+https://www.tate.org.uk/art/art-terms/z/zero
+
+https://www.artsy.net/gene/group-zero
 
 
-Heinz Mack
-The Artists Group Zerro 
+
+
+
+
+
