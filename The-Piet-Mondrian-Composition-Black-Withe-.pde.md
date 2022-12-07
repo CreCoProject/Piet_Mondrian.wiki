@@ -12,13 +12,64 @@ of black Crosses about the Canvas. This Crosses divide the Canvas
 in little Areas this Idea is important to his latter Style
 and Remember me at the Art of Heinz Mack and Zero.
 
-Piet Mondrian
-Piet Mondrian famous Style
-Piet Mondrians Natural Paintings
-Piet Mondrians Cubism Paintings
-Analytical Cubism
-Synthetical Cubism
-Piet Mondrians Compositions
+## Piet Mondrian
+https://en.wikipedia.org/wiki/Piet_Mondrian
+
+https://www.wikiart.org/de/piet-mondrian
+
+https://www.hausaufderalb.de/piet-mondrian
+
+https://artinwords.de/piet-mondrian/
+
+https://www.kunstsammlung.de/de/exhibitions/mondrian-evolution
+
+## Piet Mondrian famous Style
+https://learnodo-newtonic.com/piet-mondrian-famous-paintings
+
+https://magazine.artland.com/piet-mondrian-bio-famous-paintings/
+
+https://niood.com/the-10-most-famous-artworks-of-piet-mondrian/
+
+https://www.theartist.me/art-inspiration/7-most-famous-artworks-by-piet-mondrian/
+
+https://www.piet-mondrian.org/
+
+## Piet Mondrians Cubism Paintings
+http://www.pietmondrian.eu/english/mondrians-oeuvre/3-cubism.html
+
+https://www.britannica.com/biography/Piet-Mondrian/Cubist-period-in-Paris
+
+https://eclecticlight.co/2020/03/19/realist-paintings-of-piet-mondrian-3/
+
+https://www.kunstmuseum.nl/en/exhibitions/mondrian-and-cubism-paris-1912-1914
+
+https://www.pinterest.de/pin/141370875787887525/
+
+## Analytical Cubism
+https://www.tate.org.uk/art/art-terms/a/analytical-cubism
+
+https://www.thecollector.com/what-is-analytical-cubism/
+
+https://www.theartstory.org/definition/analytic-cubism/
+
+https://www.wikiart.org/en/paintings-by-style/analytical-cubism
+
+https://www.widewalls.ch/magazine/analytic-cubism
+
+## Synthetical Cubism
+https://www.tate.org.uk/art/art-terms/s/synthetic-cubism
+
+https://www.britannica.com/art/Synthetic-Cubism
+
+http://www.visual-arts-cork.com/history-of-art/synthetic-cubism.htm
+
+https://www.wikiart.org/en/paintings-by-style/synthetic-cubism#!#filterName:all-works,viewType:masonry
+
+https://www.widewalls.ch/magazine/synthetic-cubism
+
+## Piet Mondrians Compositions
+
+
 Piet Mondrians analytical Cubism Paintings
 Piet Mondrians synthetically Cubism Paintings
 Heinz Mack
