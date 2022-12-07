@@ -68,9 +68,31 @@ https://www.wikiart.org/en/paintings-by-style/synthetic-cubism#!#filterName:all-
 https://www.widewalls.ch/magazine/synthetic-cubism
 
 ## Piet Mondrians Compositions
+https://www.metmuseum.org/art/collection/search/490012
+
+https://www.arsmundi.de/piet-mondrian-bild-composition-a-1920-gerahmt-801853/
+
+https://www.pinterest.de/pin/562598178432095226/
+
+https://www.khanacademy.org/humanities/ap-art-history/later-europe-and-americas/modernity-ap/a/mondrian-composition
+
+https://shop.tagesspiegel.de/unser-sortiment/kunst/bauhaus/5850/composition-a-1920
+
+## Piet Mondrians analytical Cubism Paintings
+https://www.piet-mondrian.org/oval-composition-trees.jsp
+
+https://blog.singulart.com/en/2020/01/20/gray-tree-1911-piet-mondrians-early-experiments-with-cubism/
+
+https://www.museothyssen.org/en/collection/artists/mondrian-piet/composition-no-xiii-composition-2
+
+https://www.piet-mondrian.eu/introduction/an-overview/the-one-and-the-many/
+
+https://www.widewalls.ch/magazine/analytic-cubism
+
+## Piet Mondrians synthetically Cubism Paintings
+https://www.piet-mondrian.org/composition.jsp
 
 
-Piet Mondrians analytical Cubism Paintings
-Piet Mondrians synthetically Cubism Paintings
+
 Heinz Mack
 The Artists Group Zerro 
