@@ -85,11 +85,23 @@ https://artfilemagazine.com/line-in-art/
 https://www.artyfactory.com/art_appreciation/visual-elements/line.html
 
 ## Alpha Value
+https://en.wikipedia.org/wiki/Alpha_compositing
 
+https://www.graphicsmill.com/docs/gm/alpha-channel.htm
 
-Transparency 
+https://www.vectornator.io/blog/alpha-channel/
 
+https://graphicdesign.stackexchange.com/questions/94427/what-does-alpha-mean-in-design-software
 
+https://developer.mozilla.org/en-US/docs/Web/CSS/alpha-value
 
+## Transparency 
+https://en.wikipedia.org/wiki/Transparency_(graphic)
 
+https://www.canva.com/learn/transparency-in-graphic-design/
 
+https://www.pinterest.com/luisagranadagomez/transparency/
+
+https://www.wikiwand.com/en/Transparency_(graphic)
+
+https://graphics.fandom.com/wiki/Transparency
