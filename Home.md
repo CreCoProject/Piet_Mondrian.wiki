@@ -102,8 +102,27 @@ https://www.cabinetmagazine.org/issues/65/powell.php
 https://www.alamy.com/stock-photo/squares-rectangles-art.html
 
 ## Brodway Boogie Woogie
-Piet Mondrian and World War II.
-Cubism
-analytical Cubism
+https://en.wikipedia.org/wiki/Broadway_Boogie_Woogie
+https://www.moma.org/collection/works/78682
+http://www.see-this-sound.at/werke/46.html
+https://newyorkaktuell.nyc/abroadway-boogie-woogie-von-piet-mondrian-eines-der-wichtigsten-und-sicher-auch-teuersten-gemalde-mit-new-york-motiv/
+https://www.piet-mondrian.org/broadway-boogie-woogie.jsp
+
+## Piet Mondrian and World War II.
+https://www.mondriaanhuis.nl/en/do-mondriaan/on-view/mondriaan-and-world-war-ii
+https://medium.com/george-st-gallery/the-power-of-the-creative-arts-to-change-the-world-ba99d69007d8
+https://www.piet-mondrian.org/victory-boogie-woogie.jsp
+https://georgiamuseum.org/art/exhibitions/carl-holty-search-for-the-grail/chapter7-early-work-through-world-war-ii/
+
+## Cubism
+https://en.wikipedia.org/wiki/Cubism
+https://www.tate.org.uk/art/art-terms/cubism
+https://www.britannica.com/art/Cubism
+https://www.metmuseum.org/toah/hd/cube/hd_cube.htm
+https://www.theartstory.org/movement/cubism/
+
+## analytical Cubism
+
+
 synthetically Cubism
 Piet Mondrian and Cubism
