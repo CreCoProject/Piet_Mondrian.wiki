@@ -122,7 +122,27 @@ https://www.metmuseum.org/toah/hd/cube/hd_cube.htm
 https://www.theartstory.org/movement/cubism/
 
 ## analytical Cubism
+https://www.tate.org.uk/art/art-terms/a/analytical-cubism
+https://www.thoughtco.com/analytical-cubism-183189
+https://www.theartstory.org/definition/analytic-cubism/
+https://www.artlex.com/art-movements/cubism/analytic-cubism/
+https://www.wikiart.org/en/paintings-by-style/analytical-cubism
+
+## synthetically Cubism
+https://www.tate.org.uk/art/art-terms/s/synthetic-cubism
+https://www.thoughtco.com/synthetic-cubism-definition-183242
+https://www.thecollector.com/what-is-synthetic-cubism/
+https://www.ideelart.com/magazine/synthetic-cubism
+https://www.artlex.com/art-movements/cubism/synthetic-cubism/
+
+## Piet Mondrian and Cubism
+https://www.britannica.com/biography/Piet-Mondrian/Cubist-period-in-Paris
+http://www.pietmondrian.eu/english/mondrians-oeuvre/3-cubism.html
+https://ocula.com/art-galleries/karsten-schubert/publications/mondrian-and-cubism-paris-19121914/
+https://www.facebook.com/historyofart2016/videos/mondrian-and-cubism-paris-1912-1914-kunstmuseum-den-haag/303534204046402/
+https://www.facebook.com/historyofart2016/videos/mondrian-and-cubism-paris-1912-1914-kunstmuseum-den-haag/303534204046402/
 
 
-synthetically Cubism
-Piet Mondrian and Cubism
+
+
+
