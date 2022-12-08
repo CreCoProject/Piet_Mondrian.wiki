@@ -38,15 +38,56 @@ Now it would been fine when you enjoy my Art and the Art
 of Piet Mondrian and play a little bit with the one or 
 other of this Programs
 
-Piet Mondrian
-Piet Mondrian Computer Art
-De Stijl
-Experiments in Art
-Vertical and Horizontal in Art
-The Golden Ratio
-The Division of a Image
-Implicit versus Explicit
-Lines in Art
+## Piet Mondrian
+https://de.wikipedia.org/wiki/Piet_Mondrian
+https://www.wikiart.org/de/piet-mondrian
+https://www.hausaufderalb.de/piet-mondrian
+https://blog.artsper.com/de/ein-naeherer-einblick-de/10-dinge-piet-mondrian/
+https://www.kunstsammlung.de/de/exhibitions/mondrian-evolution
+
+## Piet Mondrian Computer Art
+https://www.twinkl.com/resource/piet-mondrian-digital-abstract-painting-t-i-1639564076
+https://pixels.com/art/digital+art/piet+mondrian
+https://www.researchgate.net/figure/Computer-sketch-of-Mondrians-Composition-With-Red-Blue-Yellow-And-White-Nom-III-1939_fig2_238736181
+http://dada.compart-bremen.de/item/artwork/5
+https://www.oreilly.com/library/view/thinking-recursively-with/9780471701460/9780471701460_mondrian_and_computer_art.html
+
+## De Stijl
+https://en.wikipedia.org/wiki/De_Stijl
+https://www.kunst-zeiten.de/De_Stijl
+https://architekten-scout.com/allgemein/de-stijl
+https://www.holland.com/de/tourist/holland-storys/mondrian-de-stijl.htm
+https://www.tate.org.uk/art/art-terms/d/de-stijl
+
+## Experiments in Art
+https://en.wikipedia.org/wiki/Experiments_in_Art_and_Technology
+https://monoskop.org/Experiments_in_Art_and_Technology
+https://experiments.withgoogle.com/collection/arts-culture
+https://www.tate.org.uk/art/art-terms/e/experiments-art-and-technology-eat
+https://www.theartist.me/art/experimentation-in-art-ideas/
+
+## Vertical and Horizontal in Art
+https://www.getty.edu/education/for_teachers/building_lessons/elements.html
+https://www.retroavangarda.com/the-meaning-of-line-directions-in-art/
+https://artuk.org/discover/stories/horizontal-or-vertical
+http://www.the-art-of-composition.com/vertical-and-horizontal-balance.html
+https://www.youtube.com/watch?v=G55Z-pSmcEs
+
+## The Golden Ratio
+https://en.wikipedia.org/wiki/Golden_ratio
+https://www.mathsisfun.com/numbers/golden-ratio.html
+https://www.canva.com/learn/what-is-the-golden-ratio/
+https://www.britannica.com/science/golden-ratio
+https://www.adobe.com/creativecloud/design/discover/golden-ratio.html
+
+## Implicit versus Explicit
+https://www.merriam-webster.com/words-at-play/usage-of-explicit-vs-implicit
+https://www.dictionary.com/e/explicit-vs-implicit/
+https://writingexplained.org/implicit-vs-explicit-difference
+https://7esl.com/implicit-vs-explicit/
+https://www.cloudbees.com/blog/what-is-the-difference-between-implicit-vs-explicit-programming
+
+## Lines in Art
 Rectangles in Art
 Brodway Boogie Woogie
 Piet Mondrian and World War II.
