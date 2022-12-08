@@ -88,8 +88,20 @@ https://7esl.com/implicit-vs-explicit/
 https://www.cloudbees.com/blog/what-is-the-difference-between-implicit-vs-explicit-programming
 
 ## Lines in Art
-Rectangles in Art
-Brodway Boogie Woogie
+https://artincontext.org/line-in-art/
+https://yourartpath.com/types-of-line-in-art-meaning
+https://thevirtualinstructor.com/line.html
+https://artfilemagazine.com/line-in-art/
+https://www.artyfactory.com/art_appreciation/visual-elements/line.html
+
+## Rectangles in Art
+https://www.pinterest.com/nsilvestri3635/rectangle-art/
+https://philamuseum.org/doc_downloads/education/lessonPlans/Art%20and%20the%20Golden%20Rectangle.pdf
+https://mathigon.org/task/mondrians-rectangles
+https://www.cabinetmagazine.org/issues/65/powell.php
+https://www.alamy.com/stock-photo/squares-rectangles-art.html
+
+## Brodway Boogie Woogie
 Piet Mondrian and World War II.
 Cubism
 analytical Cubism
